@@ -27,5 +27,8 @@
     "prettier-plugin-tailwindcss": "0.5.6",
     "tailwindcss": "3.3.4",
     "vite": "4.5.0"
+  },
+  "optionalDependencies": {
+    "material-tailwind-kit-react": "github:acilcrew/react-template-2#65acf5809f5394dd4384fb9f799a1486a94ea90e"
   }
 }
